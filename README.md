@@ -61,4 +61,5 @@ streamlit run monitor_cyber.py --server.address 0.0.0.0
 
 Esta ferramenta foi desenvolvida para fins educacionais e de monitoramento de redes próprias. O uso de scanners de portas em redes de terceiros sem autorização pode ser ilegal. Use com responsabilidade.
 
+
 Desenvolvido por Rafael Araujo Venas
