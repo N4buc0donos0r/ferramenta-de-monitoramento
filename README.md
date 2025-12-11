@@ -3,8 +3,10 @@
 Uma ferramenta integrada de Defesa (Blue Team) e Reconhecimento (Red Team) desenvolvida em Python e Streamlit.
 
 📸 Screenshots
+[Painel de monitoramento] (prints001.png)
 
-
+[Scanner de Portas] (prints002.png)
+[Detalhes das Portas] (prints003.png)
 
 (Aqui você pode colocar um print da sua ferramenta funcionando depois)
 
@@ -63,3 +65,4 @@ Esta ferramenta foi desenvolvida para fins educacionais e de monitoramento de re
 
 
 Desenvolvido por Rafael Araujo Venas
+
