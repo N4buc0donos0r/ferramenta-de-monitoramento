@@ -39,8 +39,7 @@ Certifique-se de ter o Python instalado.
 Clone o repositório:
 
 
-git clone [https://github.com/N4buc0donos0r/ferramenta-de-monitoramento
-
+git clone [https://github.com/RafaelAraujoVenas/ferramenta-de-monitoramento
 
 Instale as dependências:
 
@@ -65,4 +64,5 @@ Esta ferramenta foi desenvolvida para fins educacionais e de monitoramento de re
 
 
 Desenvolvido por Rafael Araujo Venas
+
 
